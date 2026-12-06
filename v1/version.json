@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "build": 7,
- "generated": "2026-12-06T16:40:02Z",
- "size": 4533530,
- "sha256": "5a10d320cd5ead2ef73e22ba4f4b3302e2d8bbb36f11e99587173ee44fbb78c6",
- "signature": "PgiwaWqWZi++/JnBPtLxD5PG8iYCDCyEO6U63snvcc3lqhATiHiszqeRwkJTkYY0tMR63EL6xhE+1DRJ5aL2CA=="
+ "build": 8,
+ "generated": "2026-12-06T16:46:32Z",
+ "size": 4533514,
+ "sha256": "f241d0858587cbc102428c8010b5d9e746593d385c63f4853066d789e0d5cc85",
+ "signature": "mPoBNt0MQQeHFUT++qMGqS150VNGxGsQ1zlH6OEsCa03b0CbrVipKE2WZxLHceQbWh0yGdUpJfQgersDYfLtBg=="
 }
